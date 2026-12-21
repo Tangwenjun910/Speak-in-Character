@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.pdb
+*.bin
+*.lib
+*.obj
+*.zip
+dist/
+.zig-cache/
+__pycache__/
+native/freq-dict.txt
