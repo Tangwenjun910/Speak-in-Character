@@ -31,5 +31,5 @@ foreach($mode in "solo","together"){
 }
 
 $stage=New-Item -ItemType Directory -Path 'dist/BepInEx/plugins/SpeakInCharacter' -Force
-Copy-Item SpeakInCharacter.dll,SpeakInCharacterCore.bin,README.md,THIRD-PARTY-NOTICES.txt -Destination $stage.FullName -Force
+Copy-Item SpeakInCharacter.dll,SpeakInCharacterCore.bin,README.md,LICENSE,THIRD-PARTY-NOTICES.txt -Destination $stage.FullName -Force
 Compress-Archive -LiteralPath 'dist/BepInEx' -DestinationPath 'dist/Speak-in-Character-0.1.0-beta.zip' -Force

@@ -70,3 +70,9 @@ Use Windows x64 with .NET Framework 4.x, PowerShell, Zig and a local copy of Cas
 The script runs voice, menu, chat and mode checks and builds the installation archive in dist. Keep the native core next to the plugin. The embedded adapter is loaded only when Together is present. The plugin identifier stays local.cu.headspeech for compatibility with older settings.
 
 The checked-in native/voice.inc is ready to compile. To edit the Chinese dictionary, place jieba/dict.txt in native/freq-dict.txt and run python native/voice.py. See THIRD-PARTY-NOTICES.txt for the dictionary license. Game and mod dependencies are not redistributed here.
+
+## License / 许可证
+
+Speak in Character is released under the [MIT License](LICENSE). See [third-party notices](THIRD-PARTY-NOTICES.txt) for the jieba dictionary attribution and license.
+
+本项目采用 [MIT 许可证](LICENSE) 发布。jieba 词典的版权和许可声明见[第三方声明](THIRD-PARTY-NOTICES.txt)。
